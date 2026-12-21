@@ -238,4 +238,4 @@ log show --last 5m --predicate 'process == "bluetoothd"' | grep -E "DeviceFound|
 
 ## 9. License
 
-GPL-3.0（与原项目一致）。`bluetoothd` 属于 Apple，本仓库**不包含**任何 Apple 二进制文件，只包含补丁的字节常量与偏移。
+`apply-fix.py` 及上游 GPL 内容继续采用 [GPL-3.0](LICENSE)。本仓库作者独立创作、且有权单独授权的文档文字（`README.md` 和 `docs/`）采用 [MITNC-1.0](LICENSE-MITNC)；第三方内容和受 GPL 约束的派生部分仍遵循其原许可证。此前已按 GPL 授予的权利不受此声明影响。`bluetoothd` 属于 Apple，本仓库**不包含**任何 Apple 二进制文件，只包含补丁的字节常量与偏移。
